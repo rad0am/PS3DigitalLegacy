@@ -17,7 +17,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/716",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 52039,
             "igdbUrl": "https://www.igdb.com/games/3d-ultra-minigolf-adventures-2",
@@ -60,7 +60,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1021",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 52038,
             "igdbUrl": "https://www.igdb.com/games/4-elements-hd",
@@ -1254,7 +1254,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/773",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 30251,
             "igdbUrl": "https://www.igdb.com/games/acceleration-of-suguri-x-edition-hd",
@@ -1493,7 +1493,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/917",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 52032,
             "igdbUrl": "https://www.igdb.com/games/akimi-village",
@@ -5946,7 +5946,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 4675,
             "igdbUrl": "https://www.igdb.com/games/angry-birds-trilogy",
@@ -13210,7 +13210,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1488",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 10017,
             "igdbUrl": "https://www.igdb.com/games/babel-rising",
@@ -16634,7 +16634,7 @@
                     }
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "EU": "EP0006-BLES01832_00-BF4PREMIUMEDITIO-E005"
             },
@@ -16711,7 +16711,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 352,
             "igdbUrl": "https://www.igdb.com/games/battlefield-bad-company-2",
@@ -16832,7 +16832,7 @@
                     }
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "TWD": "HP0006-BLAS50725_00-PREM000000000001-H010"
             },
@@ -17298,7 +17298,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/303",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [
                 "Also released on PS3 disc in: Plants vs. Zombies (PS3 retail disc)"
             ],
@@ -24788,7 +24788,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/699",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 95008,
             "igdbUrl": "https://www.igdb.com/games/blokus",
@@ -31806,7 +31806,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 620,
             "igdbUrl": "https://www.igdb.com/games/burnout-paradise",
@@ -46085,7 +46085,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/352",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 19435,
             "igdbUrl": "https://www.igdb.com/games/catan--1",
@@ -46325,7 +46325,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [
                 "Also released on PS3 disc in: Midway Arcade Origins"
             ],
@@ -46878,7 +46878,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/3334",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2358,
             "igdbUrl": "https://www.igdb.com/games/chivalry-medieval-warfare",
@@ -50184,7 +50184,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/506",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21085,
             "igdbUrl": "https://www.igdb.com/games/crescent-pale-mist",
@@ -50683,7 +50683,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "UP0006-NPUB30757_00-ASIACRYSIS3HDD01-K002",
                 "SGD": "UP0006-NPUB30757_00-ASIACRYSIS3HDD01-H002"
@@ -60843,7 +60843,7 @@
             "regions": [
                 "NA"
             ],
-            "digitalOnly": true,
+            "digitalOnly": false,
             "prices": [],
             "trophies": {
                 "supported": false,
@@ -60851,7 +60851,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 44594,
             "igdbUrl": "https://www.igdb.com/games/days-of-thunder-nascar-edition",
@@ -66966,7 +66966,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1871",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 10177,
             "igdbUrl": "https://www.igdb.com/games/defenders-of-ardania",
@@ -68101,7 +68101,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/237",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 6377,
             "igdbUrl": "https://www.igdb.com/games/diner-dash",
@@ -68166,7 +68166,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 524,
             "igdbUrl": "https://www.igdb.com/games/dirt-3",
@@ -71834,7 +71834,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1748",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 52918,
             "igdbUrl": "https://www.igdb.com/games/doom-classic-complete",
@@ -79325,7 +79325,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/672",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21735,
             "igdbUrl": "https://www.igdb.com/games/dream-chronicles",
@@ -79367,7 +79367,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/136",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 10250,
             "igdbUrl": "https://www.igdb.com/games/droplitz",
@@ -80680,7 +80680,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 1320,
             "igdbUrl": "https://www.igdb.com/games/eve-dust-514",
@@ -84047,7 +84047,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/380",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 20420,
             "igdbUrl": "https://www.igdb.com/games/earthworm-jim-hd",
@@ -90578,7 +90578,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 5311,
             "igdbUrl": "https://www.igdb.com/games/f1-race-stars",
@@ -92901,7 +92901,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [
                 "Also released on PS3 disc in: Best of PlayStation Network Vol. 1"
             ],
@@ -101502,7 +101502,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/3080",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 10338,
             "igdbUrl": "https://www.igdb.com/games/frozen-synapse-prime",
@@ -102221,7 +102221,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/910",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 15134,
             "igdbUrl": "https://www.igdb.com/games/gatling-gears",
@@ -103386,7 +103386,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1936",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 8949,
             "igdbUrl": "https://www.igdb.com/games/god-mode",
@@ -104604,7 +104604,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7316,
             "igdbUrl": "https://www.igdb.com/games/gran-turismo-6",
@@ -105075,7 +105075,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 6415,
             "igdbUrl": "https://www.igdb.com/games/grid-autosport",
@@ -105125,7 +105125,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21810,
             "igdbUrl": "https://www.igdb.com/games/gripshift",
@@ -105169,7 +105169,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/289",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 4898,
             "igdbUrl": "https://www.igdb.com/games/groovin-blocks",
@@ -105233,7 +105233,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 97105,
             "igdbUrl": "https://www.igdb.com/games/gti-club-plus-rally-cote-dazur",
@@ -105886,7 +105886,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1740",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7892,
             "igdbUrl": "https://www.igdb.com/games/guardians-of-middle-earth",
@@ -106051,7 +106051,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/360",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 16233,
             "igdbUrl": "https://www.igdb.com/games/gundeadligne",
@@ -106100,7 +106100,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/538",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 27949,
             "igdbUrl": "https://www.igdb.com/games/gundemonium-recollection",
@@ -107319,7 +107319,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/348",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 4908,
             "igdbUrl": "https://www.igdb.com/games/hasbro-family-game-night",
@@ -111644,7 +111644,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/539",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 16232,
             "igdbUrl": "https://www.igdb.com/games/hitogata-happa",
@@ -115180,7 +115180,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/164",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 15937,
             "igdbUrl": "https://www.igdb.com/games/invincible-tiger-the-legend-of-han-tao",
@@ -115220,7 +115220,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/3229",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 60781,
             "igdbUrl": "https://www.igdb.com/games/invokers-tournament",
@@ -118606,7 +118606,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 47433,
             "igdbUrl": "https://www.igdb.com/games/jojos-bizarre-adventure-hd--1",
@@ -118981,7 +118981,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7025,
             "igdbUrl": "https://www.igdb.com/games/jurassic-park-the-game",
@@ -125205,7 +125205,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "EU": "EP4153-NPEZ00374_00-0000111122223333-E001"
             },
@@ -134015,7 +134015,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2140,
             "igdbUrl": "https://www.igdb.com/games/littlebigplanet-2",
@@ -134380,7 +134380,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7330,
             "igdbUrl": "https://www.igdb.com/games/littlebigplanet-3",
@@ -135855,7 +135855,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7365,
             "igdbUrl": "https://www.igdb.com/games/mag",
@@ -136479,7 +136479,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 81444,
             "igdbUrl": "https://www.igdb.com/games/magic-the-gathering-duels-of-the-planeswalkers",
@@ -136534,7 +136534,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 16173,
             "igdbUrl": "https://www.igdb.com/games/magic-the-gathering-duels-of-the-planeswalkers-2012",
@@ -136590,7 +136590,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 1891,
             "igdbUrl": "https://www.igdb.com/games/magic-the-gathering-duels-of-the-planeswalkers-2013",
@@ -147593,7 +147593,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 20142,
             "igdbUrl": "https://www.igdb.com/games/mercury-hg",
@@ -152700,7 +152700,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 8339,
             "igdbUrl": "https://www.igdb.com/games/minecraft-story-mode",
@@ -153357,7 +153357,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 4841,
             "igdbUrl": "https://www.igdb.com/games/modnation-racers",
@@ -154397,7 +154397,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/3697",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 53379,
             "igdbUrl": "https://www.igdb.com/games/monster-jam-battlegrounds",
@@ -155177,7 +155177,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 1619,
             "igdbUrl": "https://www.igdb.com/games/mortal-kombat-ii",
@@ -169809,7 +169809,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/2058",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 16446,
             "igdbUrl": "https://www.igdb.com/games/narco-terror",
@@ -169969,7 +169969,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2633,
             "igdbUrl": "https://www.igdb.com/games/naughty-bear",
@@ -173594,7 +173594,7 @@
                     }
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "UP0006-NPHB00478_00-NFSTHERUNFULGAME-K002",
                 "SGD": "UP0006-NPHB00478_00-NFSTHERUNFULGAME-H002"
@@ -176757,7 +176757,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/355",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21204,
             "igdbUrl": "https://www.igdb.com/games/outrun-online-arcade",
@@ -176805,7 +176805,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 3763,
             "igdbUrl": "https://www.igdb.com/games/pacific-rim",
@@ -180368,7 +180368,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [
                 "Also released on PS3 disc in: Plants vs. Zombies (PS3 retail disc)"
             ],
@@ -189974,7 +189974,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1130",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "HP0743-NPHB00429_00-PJSHOOTERSS00001-K001",
                 "HKD": "HP0743-NPHB00429_00-PJSHOOTERSS00001-H001"
@@ -190583,7 +190583,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/766",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [
                 "Also released on PS3 disc in: Plants vs. Zombies (PS3 retail disc)"
             ],
@@ -204861,7 +204861,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/2485",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 80196,
             "igdbUrl": "https://www.igdb.com/games/playstation-home",
@@ -204965,7 +204965,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2047,
             "igdbUrl": "https://www.igdb.com/games/poker-night-2",
@@ -206093,7 +206093,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21705,
             "igdbUrl": "https://www.igdb.com/games/powerup-forever",
@@ -207485,7 +207485,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1261",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 10728,
             "igdbUrl": "https://www.igdb.com/games/puddle",
@@ -207542,7 +207542,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/140",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21287,
             "igdbUrl": "https://www.igdb.com/games/the-punisher-no-mercy",
@@ -209433,7 +209433,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 1980,
             "igdbUrl": "https://www.igdb.com/games/q-bert",
@@ -214375,7 +214375,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 3056,
             "igdbUrl": "https://www.igdb.com/games/rampage-world-tour",
@@ -214423,7 +214423,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [
                 "Also released on PS3 disc in: Midway Arcade Origins"
             ],
@@ -214837,7 +214837,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1108",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 47447,
             "igdbUrl": "https://www.igdb.com/games/real-steel",
@@ -225869,7 +225869,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/315",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21770,
             "igdbUrl": "https://www.igdb.com/games/revenge-of-the-wounded-dragons",
@@ -226048,7 +226048,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2110,
             "igdbUrl": "https://www.igdb.com/games/ride-to-hell-retribution",
@@ -226391,7 +226391,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/698",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 3693,
             "igdbUrl": "https://www.igdb.com/games/risk-factions",
@@ -226771,7 +226771,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1064",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "HP0017-NPHB00410_00-ROCHARDFULL00000-K001",
                 "HKD": "HP0017-NPHB00410_00-ROCHARDFULL00000-H001"
@@ -226823,7 +226823,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1579",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2696,
             "igdbUrl": "https://www.igdb.com/games/rock-band-blitz",
@@ -227171,7 +227171,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "HP0102-NPHB00012_00-ROCKETMENGAME000-K001"
             },
@@ -227956,7 +227956,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/2355",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 52812,
             "igdbUrl": "https://www.igdb.com/games/rust-buccaneers",
@@ -237110,7 +237110,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7448,
             "igdbUrl": "https://www.igdb.com/games/scott-pilgrim-vs-the-world-the-game",
@@ -237851,7 +237851,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/903",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "HP0177-NPHB00310_00-SEGARALLYARCADE1-K001"
             },
@@ -238403,7 +238403,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/378",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7518,
             "igdbUrl": "https://www.igdb.com/games/shank",
@@ -239233,7 +239233,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1102",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 16273,
             "igdbUrl": "https://www.igdb.com/games/sideway-new-york",
@@ -239278,7 +239278,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1273",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2826,
             "igdbUrl": "https://www.igdb.com/games/the-simpsons-arcade-game",
@@ -239504,7 +239504,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 85700,
             "igdbUrl": "https://www.igdb.com/games/singstar--2",
@@ -241551,7 +241551,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/828",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 15122,
             "igdbUrl": "https://www.igdb.com/games/slam-bolt-scrappers",
@@ -243632,7 +243632,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7460,
             "igdbUrl": "https://www.igdb.com/games/socom-u-s-navy-seals-confrontation",
@@ -245253,7 +245253,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/2405",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 22030,
             "igdbUrl": "https://www.igdb.com/games/soulcalibur-lost-swords",
@@ -253890,7 +253890,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 8873,
             "igdbUrl": "https://www.igdb.com/games/superfrog-hd",
@@ -255851,7 +255851,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/831",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 13766,
             "igdbUrl": "https://www.igdb.com/games/swarm",
@@ -256186,7 +256186,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/408",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 10783,
             "igdbUrl": "https://www.igdb.com/games/swords-and-soldiers",
@@ -256981,7 +256981,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 6452,
             "igdbUrl": "https://www.igdb.com/games/tales-of-zestiria",
@@ -257090,7 +257090,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/2473",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2598,
             "igdbUrl": "https://www.igdb.com/games/teenage-mutant-ninja-turtles-out-of-the-shadows",
@@ -257137,7 +257137,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/185",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 21848,
             "igdbUrl": "https://www.igdb.com/games/teenage-mutant-ninja-turtles-turtles-in-time-re-shelled",
@@ -257687,7 +257687,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/567",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "HP0017-NPHB00257_00-TERROVERFULLGAME-K001",
                 "HKD": "HP0017-NPHB00257_00-TERROVERFULLGAME-H001"
@@ -258914,7 +258914,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/80",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 92652,
             "igdbUrl": "https://www.igdb.com/games/texas-cheat-em",
@@ -259595,7 +259595,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/2318",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7649,
             "igdbUrl": "https://www.igdb.com/games/tiny-brains",
@@ -260622,7 +260622,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1201",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 2317,
             "igdbUrl": "https://www.igdb.com/games/toki-tori",
@@ -261011,7 +261011,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1591",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 1382,
             "igdbUrl": "https://www.igdb.com/games/tony-hawk-s-pro-skater-hd",
@@ -261459,7 +261459,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/3115",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 17179,
             "igdbUrl": "https://www.igdb.com/games/toybox-turbos",
@@ -263054,7 +263054,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/412",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "HP9000-NPHA80114_00-TUMBLEFULL000000-K001",
                 "HKD": "HP9000-NPHA80114_00-TUMBLEFULL000000-H003"
@@ -263842,7 +263842,7 @@
                     }
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "NA": "UP9000-BCUS98233_00-UNCHARTED3GOTYDL-U004"
             },
@@ -264514,7 +264514,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/302",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 81358,
             "igdbUrl": "https://www.igdb.com/games/uno--2",
@@ -269874,7 +269874,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1215",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 24237,
             "igdbUrl": "https://www.igdb.com/games/voltron-defender-of-the-universe",
@@ -270528,7 +270528,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1221",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 19211,
             "igdbUrl": "https://www.igdb.com/games/wanted-corp",
@@ -270574,7 +270574,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/993",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 7045,
             "igdbUrl": "https://www.igdb.com/games/warhammer-40-000-kill-team",
@@ -270708,7 +270708,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 79687,
             "igdbUrl": "https://www.igdb.com/games/warhawk--2",
@@ -271441,7 +271441,7 @@
             },
             "psnprofilesUrl": null,
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 20735,
             "igdbUrl": "https://www.igdb.com/games/wheels-of-destruction",
@@ -272379,7 +272379,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1077",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 94127,
             "igdbUrl": "https://www.igdb.com/games/who-wants-to-be-a-millionaire-special-editions",
@@ -273180,7 +273180,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1412",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 6759,
             "igdbUrl": "https://www.igdb.com/games/world-gone-sour",
@@ -275324,7 +275324,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1900",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 19972,
             "igdbUrl": "https://www.igdb.com/games/wrc-powerslide",
@@ -275585,7 +275585,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "storeSkus": {
                 "KRW": "UP1001-NPUB31119_00-ASIAXCOMFULLGAME-K007",
                 "HKD": "UP1001-NPUB31119_00-ASIAXCOMFULLGAME-H007"
@@ -275641,7 +275641,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/668",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 80408,
             "igdbUrl": "https://www.igdb.com/games/x-men--1",
@@ -284992,7 +284992,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 20730,
             "igdbUrl": "https://www.igdb.com/games/zen-pinball",
@@ -286205,7 +286205,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/177",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 18053,
             "igdbUrl": "https://www.igdb.com/games/zombie-apocalypse",
@@ -286255,7 +286255,7 @@
                     "prices": []
                 }
             ],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 51650,
             "igdbUrl": "https://www.igdb.com/games/zombie-apocalypse-never-die-alone",
