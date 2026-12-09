@@ -60,14 +60,10 @@
 	const visible = $derived(current.slice(0, shown));
 
 	// Total price of the active tab (and platform filter). A physical-release game has no digital price
-	// of its own, so it is not counted; currencies are never converted.
+	// of its own unless the store lists one (then it counts); currencies are never converted.
 	const sum = $derived(
 		catalogStore.pricesReady
-			? sumPrices(
-					current,
-					(item) => (item.kind === 'game' && !item.digitalOnly ? null : catalogStore.display(item)),
-					settings.currency
-				)
+			? sumPrices(current, (item) => catalogStore.display(item), settings.currency)
 			: null
 	);
 	const totalText = $derived(

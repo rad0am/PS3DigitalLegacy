@@ -87,7 +87,7 @@ The design (`design/`, see its README) treats the two platforms as one catalog w
 - **DLC is always digital only.** DLC cannot be bought physically, so every DLC entry counts as digital only regardless of its parent's `digitalOnly`. The "Digital only" filter applies to games, never hides DLC.
 - **Default view:** games with `digitalOnly: true`, plus all DLC when the type filter includes DLC.
 - **Games with a physical release and DLC stay reachable.** With "Digital only" on, the game is hidden as a game row but its DLC is still listed under the DLC type, each entry naming its parent game. The game's details page is still reachable (from DLC rows and from search).
-- **With "Digital only" off**, physical-release games appear with a neutral "Physical release" badge and a count such as "6 DLC, digital only". The base game has no digital price to show, so the row shows "DLC from <lowest DLC price>" or "Price unavailable".
+- **With "Digital only" off**, physical-release games appear with a neutral "Physical release" badge and a count such as "6 DLC, digital only". When the store lists a price for the game itself, the row shows it; otherwise it shows "DLC from <lowest DLC price>" or "Price unavailable".
 - **Game details of a disc game** shows a note: "This game has a physical release (disc or game card). Only its DLC is available digitally." The existing note for a disc that exists only in another region stays: "A physical release exists in another region."
 - The sidebar toggle's helper text says: "Hides games that have a physical release (disc or game card). Their DLC stays listed."
 - Do not claim the base game cannot be bought digitally; the data only says a physical release exists. Wording stays neutral.
@@ -110,7 +110,7 @@ On desktop (1280px and wider) the content takes at most 80% of the width (10% gu
 10. "PSNProfiles" button on the game details view (and on list items that have a platinum), see "PSNProfiles link".
 11. Currency selector with a browser-based default and a USD fallback, see "Currency selection".
 12. Links to report a missing game, a game to remove or correct, or a bug, see "Community reports".
-13. "Total of this list" badge on My list: the summed last known price of the games and DLC in the active tab (and platform filter). Uses the currency fallback chain without converting, so it can read `$74.96 + 7.99 EUR`. Items without a price and physical-release games (no digital price of their own) are not counted; the tooltip says how many. Bought is today's store prices, not what the user paid (`sumPrices` in `src/lib/currency/price.ts`).
+13. "Total of this list" badge on My list: the summed last known price of the games and DLC in the active tab (and platform filter). Uses the currency fallback chain without converting, so it can read `$74.96 + 7.99 EUR`. Items without a price are not counted (a physical-release game counts only when the store lists a price for it); the tooltip says how many. Bought is today's store prices, not what the user paid (`sumPrices` in `src/lib/currency/price.ts`).
 
 14. "Add to Basket" button on the game details page, see "Add to Basket and store data".
 

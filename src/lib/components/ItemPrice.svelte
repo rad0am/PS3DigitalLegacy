@@ -8,9 +8,12 @@
 
 	let { item }: { item: Item } = $props();
 
-	// A game with a disc release has no digital price of its own: show its cheapest DLC instead.
+	// A game with a disc release often has no digital price of its own: then show its cheapest DLC instead.
+	// When the store does list a price for the game, that price wins.
 	const discGame = $derived(item.kind === 'game' && !item.digitalOnly);
-	const price = $derived(discGame ? catalogStore.cheapestDlc(item) : catalogStore.display(item));
+	const own = $derived(catalogStore.display(item));
+	const fromDlc = $derived(discGame && !own);
+	const price = $derived(fromDlc ? catalogStore.cheapestDlc(item) : own);
 	const ready = $derived(catalogStore.pricesReady);
 	const locale = $derived(numberLocale());
 </script>
@@ -21,7 +24,7 @@
 	</div>
 {:else if price}
 	<div class="price">
-		{#if discGame}
+		{#if fromDlc}
 			{m.price_dlc_from({ price: formatPrice(price, locale) })}
 		{:else}
 			{formatPrice(price, locale)}
