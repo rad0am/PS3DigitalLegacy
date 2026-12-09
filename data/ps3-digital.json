@@ -39091,15 +39091,73 @@
                 "JP"
             ],
             "digitalOnly": true,
-            "prices": [],
+            "prices": [
+                {
+                    "currency": "GBP",
+                    "amount": 19.99
+                },
+                {
+                    "currency": "EUR",
+                    "amount": 24.99
+                },
+                {
+                    "currency": "PLN",
+                    "amount": 104.0
+                },
+                {
+                    "currency": "AUD",
+                    "amount": 37.95
+                },
+                {
+                    "currency": "CHF",
+                    "amount": 29.9
+                },
+                {
+                    "currency": "CZK",
+                    "amount": 689.0
+                },
+                {
+                    "currency": "DKK",
+                    "amount": 189.0
+                },
+                {
+                    "currency": "HUF",
+                    "amount": 7690.0
+                },
+                {
+                    "currency": "NOK",
+                    "amount": 239.0
+                },
+                {
+                    "currency": "NZD",
+                    "amount": 39.95
+                },
+                {
+                    "currency": "SEK",
+                    "amount": 249.0
+                },
+                {
+                    "currency": "ZAR",
+                    "amount": 399.0
+                },
+                {
+                    "currency": "TRY",
+                    "amount": 114.0
+                }
+            ],
             "trophies": {
                 "supported": true,
                 "hasPlatinum": false
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/1961",
             "dlc": [],
-            "storeStatus": "delisted",
-            "notes": [],
+            "storeStatus": "available",
+            "storeSkus": {
+                "EU": "EP0001-NPEJ00174_00-B000000000000517-E001"
+            },
+            "notes": [
+                "Still available in the EU store only as a bundle with Far Cry 3: Blood Dragon. Store prices are for the bundle."
+            ],
             "igdbId": 1976,
             "igdbUrl": "https://www.igdb.com/games/call-of-juarez-gunslinger",
             "coverPhoto": "https://images.igdb.com/igdb/image/upload/t_cover_big/coag64.jpg",
@@ -247098,7 +247156,7 @@
                 "EU",
                 "NA"
             ],
-            "digitalOnly": true,
+            "digitalOnly": false,
             "prices": [],
             "trophies": {
                 "supported": true,
@@ -247106,7 +247164,7 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/3850",
             "dlc": [],
-            "storeStatus": "unknown",
+            "storeStatus": "delisted",
             "notes": [],
             "igdbId": 23579,
             "igdbUrl": "https://www.igdb.com/games/space-hulk--1",
@@ -261345,7 +261403,7 @@
                 "EU",
                 "NA"
             ],
-            "digitalOnly": true,
+            "digitalOnly": false,
             "prices": [],
             "trophies": {
                 "supported": true,
@@ -261353,8 +261411,10 @@
             },
             "psnprofilesUrl": "https://psnprofiles.com/trophies/382",
             "dlc": [],
-            "storeStatus": "unknown",
-            "notes": [],
+            "storeStatus": "delisted",
+            "notes": [
+                "A physical release exists as a bundle with the Top Gun movie."
+            ],
             "igdbId": 187357,
             "igdbUrl": "https://www.igdb.com/games/top-gun--3",
             "coverPhoto": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4cyz.jpg",
